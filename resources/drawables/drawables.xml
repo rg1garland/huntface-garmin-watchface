@@ -1,0 +1,7 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none"/>
+    <bitmap id="TopoBg" filename="topo_bg.png" dithering="none"/>
+    <bitmap id="TopoDark" filename="topo_darkbg.png" dithering="none"/>
+    <bitmap id="shoot_icon" filename="shoot_light.png" dithering="none"/>
+    <bitmap id="ShootNight" filename="shoot_night.png" dithering="none"/>
+</drawables>

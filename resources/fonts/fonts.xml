@@ -1,0 +1,8 @@
+<fonts>
+    <font id="TidalTime" filename="tidal_time.fnt" antialias="true"/>
+    <font id="ZyrexTime" filename="zyrex_time.fnt" antialias="true"/>
+    <font id="ZyrexOutline" filename="zyrex_outline.fnt" antialias="true"/>
+    <font id="MetricMain" filename="metric_main.fnt" antialias="true"/>
+    <font id="MetricSmall" filename="metric_small.fnt" antialias="true"/>
+    <font id="MetricDate" filename="metric_date.fnt" antialias="true"/>
+</fonts>
