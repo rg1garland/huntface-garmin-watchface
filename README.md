@@ -1,6 +1,8 @@
 # Hunt Face
 
-Hunt Face is a Connect IQ watch face for the Garmin Forerunner 265, designed from `garmin_concept.png`.
+Hunt Face is a Garmin watch face for hunters. It shows sunrise, sunset and the time left in the shooting-light window, along with wind direction, heart rate, steps and battery. It is built for the Forerunner 265.
+
+The window runs from 30 minutes before sunrise to 30 minutes after sunset. Legal hours vary by state, so check your local rules.
 
 ## Data shown
 
@@ -31,4 +33,4 @@ The project currently supports the Forerunner 265 only. To create a signed Store
 .\scripts\build-store.ps1
 ```
 
-If needed, pass explicit paths with `-SdkPath` and `-DeveloperKey`. The script creates `bin\HuntFace.iq`, a release Store package for the products listed in `manifest.xml`. Create a developer account, upload the package through the [Garmin Developer Portal](https://apps.garmin.com/en-US/developer/upload), and complete the listing details, screenshots, and review submission. Review Garmin's [app review guidelines](https://developer.garmin.com/connect-iq/app-review-guidelines/) before submitting.
+If needed, pass explicit paths with `-SdkPath` and `-DeveloperKey`. The script creates `bin\HuntFace.iq`, a release Store package for the products listed in `manifest.xml`.
